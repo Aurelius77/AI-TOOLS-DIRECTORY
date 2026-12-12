@@ -5604,6 +5604,21 @@ export const toolsData = [
         "pricingPrice": "Free; Hobby $3/month",
         "visitLink": "https://deed.page"
     },
+        {
+        "_id": {
+            "$oid": "0bb8ccebcd5e78cf9ff8311d"
+        },
+        "title": "DDScore",
+        "description": "Cross-checks pitch decks, financial models, and supporting documents against public sources for first-pass private-company due diligence.",
+        "imageURL": "",
+        "categories": [
+            "Finance AI",
+            "AI For Business"
+        ],
+        "pricingType": "Paid",
+        "pricingPrice": "See website",
+        "visitLink": "https://www.ddscore.ai/"
+    },
     {
         "_id": {
             "$oid": "7c4965a4ef83d06515ba53c5"
@@ -5623,7 +5638,6 @@ export const toolsData = [
         "_id": {
             "$oid": "2b23c178c5e4cf12a3f21621"
         },
-        "number": 412,
         "title": "Kite",
         "description": "Design tool your AI agents and your team share. Claude, ChatGPT, Cursor or Codex connect through Kite's hosted MCP server and draw real, editable layers (frames, text, components, auto layout) in the same file the team edits live. Copy any frame to Figma or as HTML, React or Tailwind.",
         "imageURL": "",
@@ -5634,5 +5648,5 @@ export const toolsData = [
         "pricingType": "Freemium",
         "pricingPrice": "Free; Pro $16/editor/month billed yearly",
         "visitLink": "https://kite.new"
-    }
+    },
 ]
