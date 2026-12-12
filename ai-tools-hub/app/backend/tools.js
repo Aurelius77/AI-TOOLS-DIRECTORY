@@ -5594,7 +5594,6 @@ export const toolsData = [
 
   {
     "_id":{
-=======
             "$oid": "20bd9719259cfb5e1b2f9a63"
         },
         "title": "MakeImg",
