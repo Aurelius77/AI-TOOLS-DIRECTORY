@@ -1,4 +1,19 @@
 export const toolsData = [
+    {"_id":{"$oid":"a9c5202611240000a9c50001"},"title":"ChatSequel","description":"Free Chrome and Edge extension that continues ChatGPT replies after a configurable delay, with per-tab controls and context handoff.","imageURL":"","categories":["AI Productivity Tools"],"pricingType":"Free","pricingPrice":"Free extension; ChatGPT usage limits apply","visitLink":"https://vertexforth.com/en/prax9/chatsequel"},
+    {
+        "_id": {
+            "$oid": "492bb03f469fa272961bb806"
+        },
+        "title": "Reletter",
+        "description": "Detect and edit English and Chinese text in screenshots, menus, and product photos. Standard browser editing and watermarked previews are free. Clean PNG exports and optional Pro redraw use credits.",
+        "imageURL": "https://aiedittextinimage.com/examples/menu-photo-before.webp",
+        "categories": [
+            "AI Image Editing"
+        ],
+        "pricingType": "Freemium",
+        "pricingPrice": "Credit packs from $4.99",
+        "visitLink": "https://aiedittextinimage.com/"
+    },
     {
         "_id": {
             "$oid": "66b1fa668e00ede961e42e5c"
@@ -2025,7 +2040,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21bb7bb56d1119ff6c12f"
         },
-        "number": 156,
         "title": "AVClabs",
         "description": "AVCLabs offers an array of AI-driven multimedia solutions for video and audio editing. Their tools simplify the editing process, allowing users to create, convert, and enhance multimedia content effortlessly. With AVCLabs' AI technology, users can achieve professional-level results, making it a valuable resource for content creators and multimedia enthusiasts.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/10/AVClabs.png?media=1714509658",
@@ -2044,7 +2058,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21bb7bb56d1119ff6c130"
         },
-        "number": 157,
         "title": "Junia",
         "description": "Junia.ai Affiliate is a cutting-edge AI tool designed for affiliate marketers. It streamlines the affiliate marketing process by offering advanced analytics, lead generation, and optimization. Leveraging AI, it empowers affiliates to boost their marketing strategies, find profitable niches, and maximize their earnings through data-driven insights and automation.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/10/Junia.png?media=1714509658",
@@ -2057,7 +2070,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21bb7bb56d1119ff6c131"
         },
-        "number": 158,
         "title": "Artsmart",
         "description": "ArtSmart.ai is an innovative AI tool tailored for artists and creators. It simplifies the art creation process by offering a range of creative tools and AI-powered enhancements. This platform empowers artists to explore new artistic avenues, refine their work, and unleash their creativity with the assistance of intelligent features and guidance.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/10/artsmart.png?media=1714509658",
@@ -2070,7 +2082,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21bb7bb56d1119ff6c132"
         },
-        "number": 159,
         "title": "Socialcoffee",
         "description": "SocialCoffee.ai is a dynamic AI tool that optimizes social media marketing efforts. It provides data-driven insights and recommendations to improve content strategy and audience engagement. By harnessing AI, it empowers businesses and marketers to enhance their online presence, drive engagement, and achieve more impactful results across various social platforms.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/10/SocialCoffee-1.png?media=1714509658",
@@ -2088,7 +2099,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21bb7bb56d1119ff6c133"
         },
-        "number": 160,
         "title": "CSVIBES",
         "description": "Csvibes is an online tool that, using csv files, allow users to create e-commerce platform catalogs in minutes (like Amazon, Magento, Ebay, Prestshop and others)On Csvibes you can create multiple pdf, word, html, php, python files or multiple pages in wordpress and other platforms applying artificial intelligence models together for images and text generation.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/10/csvibes-1.png?media=1714509658",
@@ -2101,7 +2111,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21bb7bb56d1119ff6c134"
         },
-        "number": 161,
         "title": "Smudge.ai",
         "description": "Smudge.ai is a dynamic AI extension designed to boost creative content generation. This innovative tool integrates seamlessly with various applications, enhancing the creative process by suggesting content ideas, improving writing, and providing insightful recommendations. Smudge.ai empowers users with AI-driven assistance to elevate their content and streamline their workflows.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/10/Smudge-ai.png?media=1714509658",
@@ -2114,7 +2123,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21bb7bb56d1119ff6c135"
         },
-        "number": 162,
         "title": "Ssemble",
         "description": "Ssemble is a powerful AI tool that streamlines content creation and management. With its user-friendly interface, it enables users to collaborate on, organize, and publish content effortlessly. Ssemble's smart automation and intuitive features make it an ideal platform for teams looking to enhance their content production and distribution processes.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/10/SSembler.png?media=1714509658",
@@ -2127,7 +2135,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21bb7bb56d1119ff6c136"
         },
-        "number": 163,
         "title": "3commas",
         "description": "Profitable trading bots for cryptocurrencies. Profit as you sleep with carefully designed automated bots that provide the efficiency new users require with the performance elite traders want. 3commas help traders profit regardless of market conditions.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/10/Skjermbilde-2023-10-10-kl.-07.50.00.png?media=1714509658",
@@ -2140,7 +2147,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21bb7bb56d1119ff6c137"
         },
-        "number": 164,
         "title": "Coachvox",
         "description": "Create an AI version of yourself to generate leads and engage with your audience. Clone yourself with AI trained on your content and style. Coach and mentor your audience, add value to your clients and empower your team.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/06/Skjermbilde-2023-06-21-kl.-09.50.43.png?media=1714509658",
@@ -2153,7 +2159,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21bb7bb56d1119ff6c138"
         },
-        "number": 165,
         "title": "Vondy",
         "description": "Enhance productivity using AI-driven applications, dive into image generation tools for boundless creativity, and engage with chatbots sporting distinct personalities—all without the need for coding. Elevate your writing with indispensable AI apps and supercharge your creative endeavors.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/10/Skjermbilde-2024-08-05-kl.-09.47.57.png?media=1714509658",
@@ -2174,7 +2179,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21bb7bb56d1119ff6c139"
         },
-        "number": 166,
         "title": "Fireflies",
         "description": "Streamline your meeting note-taking with Fireflies.ai. This powerful tool automatically records and transcribes meetings across various platforms, including Google Meet, Zoom, Teams, and more. Its AI-Powered Search lets you find key insights in seconds, while collaboration features like comments and reactions enhance teamwork. Analyze meetings for improved performance and productivity effortlessly.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/10/Skjermbilde-2023-10-05-kl.-09.35.48.png?media=1714509658",
@@ -2187,7 +2191,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21bb7bb56d1119ff6c13a"
         },
-        "number": 167,
         "title": "Voicestars",
         "description": "Elevate your voice to the level of music legends like Drake, Rihanna, Kanye, and more. Select an AI voice, upload your track, and create the perfect AI cover. Our artist-licensed voice models bring your musical dreams to life in just a few clicks. Get ready to shine like the stars.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/10/Skjermbilde-2023-10-05-kl.-09.21.45.png?media=1714509658",
@@ -2200,7 +2203,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21bb7bb56d1119ff6c13b"
         },
-        "number": 168,
         "title": "Speechify",
         "description": "Discover Speechify: The premier AI text-to-speech app across Chrome, iOS, Android, Mac, and Edge. With 250,000+ 5-star reviews, it offers lightning-fast reading up to 9x speed, seamless cross-device syncing, and incredibly natural human-like voices. Snap a pic of any page for instant, effortless listening. Enhance your learning and accessibility experience today.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-28-kl.-12.26.50.png?media=1714509658",
@@ -2213,7 +2215,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21bb7bb56d1119ff6c13c"
         },
-        "number": 169,
         "title": "Open Art",
         "description": "Your creative vision, elevated and realized by AI.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-28-kl.-12.21.21.png?media=1714509658",
@@ -2226,7 +2227,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21c48bb56d1119ff6c13e"
         },
-        "number": 170,
         "title": "Pineapple",
         "description": "Simplify website creation with our AI Website Builder. It's your personal designer, copywriter, and developer all in one. No worries about design, hosting, or certificates. Ideal for showcasing skills, selling digital products, building portfolios, promoting beauty services, freelancing, and presenting SaaS solutions. Take control of your online presence effortlessly.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-28-kl.-12.17.20.png?media=1714509658",
@@ -2239,7 +2239,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21c48bb56d1119ff6c13f"
         },
-        "number": 171,
         "title": "Smili Media",
         "description": "Boost your content's reach with AI-Powered Clip Creation! Transform lengthy videos into 10 viral clips at lightning speed. Our AI curates the most engaging moments, extracting highlights and crafting captivating clips. Thousands of users rely on our openAI-driven platform for viral content. Elevate your video strategy and captivate your audience 10x faster.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-28-kl.-12.14.47.png?media=1714509658",
@@ -2256,7 +2255,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21c48bb56d1119ff6c140"
         },
-        "number": 172,
         "title": "Gajix",
         "description": "Discover the Future of Learning with GAJIX AI Learning Assistant. Unlock instant insights on any subject or webpage using advanced AI algorithms. Gain comprehensive knowledge with topic and subtopic loading. Deepen your understanding through thought-provoking questions. Apply newfound knowledge for career growth. Revolutionize your learning experience with GAJIX.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-28-kl.-11.57.27.png?media=1714509658",
@@ -2269,7 +2267,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21c48bb56d1119ff6c141"
         },
-        "number": 173,
         "title": "Plus AI",
         "description": "Elevate your presentations with Plus AI, the ultimate AI presentation tool for Google Slides. Craft custom presentations effortlessly, eliminate tedious tasks, and fine-tune your content with AI editing. No more starting from scratch. Install the Google Slides add-on and let AI enhance your slides where you work.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/10/Skjermbilde-2023-10-06-kl.-18.05.59.png?media=1714509658",
@@ -2282,7 +2279,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21c48bb56d1119ff6c142"
         },
-        "number": 174,
         "title": "Coursebox",
         "description": "The AI Course Creator. Design and build courses effortlessly. In just one hour, generate a course structure, convert documents and videos, engage learners with quizzes, and create a polished course. Customize, publish privately or publicly, sell, or export to your LMS. Course creation made lightning-fast and hassle-free.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-28-kl.-11.49.27.png?media=1714509658",
@@ -2295,7 +2291,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21c48bb56d1119ff6c143"
         },
-        "number": 175,
         "title": "Slides AI",
         "description": "Craft Engaging Presentation Slides Rapidly with AI. Bid farewell to laborious, manual slide creation. Harness the power of AI to effortlessly generate professional, captivating slides from your text within seconds.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/f4035f38-c716-4c09-9ad4-1dee246600d1.png?media=1714509658",
@@ -2308,7 +2303,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21c48bb56d1119ff6c144"
         },
-        "number": 176,
         "title": "Decktopus",
         "description": "Decktopus: Your All-in-One Presentation Enhancement Toolkit. Decktopus Image & Icon Finder simplifies the process. Let Decktopus craft tailored slide notes, and never worry about words again. Get more slide content effortlessly, collect real-time feedback with Forms, and add a personal touch with Voice Recorder. Elevate your brand with Custom Domain, automate with Webhook integration, and enrich your presentations with multimedia elements. With Deckto, updating your content is a breeze, no link changes required.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/a2ac142c-8703-4a78-98ca-b85ecdc2ebc9.png?media=1714509658",
@@ -2321,7 +2315,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21c48bb56d1119ff6c145"
         },
-        "number": 177,
         "title": "Lovo AI",
         "description": "LOVO AI is a text-to-speech platform that offers hyper-realistic voice generation and voice cloning. It supports over 100 languages, making it ideal for creating voiceovers for videos, marketing, training, and more, enhancing content creation with professional-grade, customizable voices.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-22-kl.-12.16.08.png?media=1714509658",
@@ -2334,7 +2327,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21c48bb56d1119ff6c146"
         },
-        "number": 178,
         "title": "Refrens",
         "description": "Discover the new way to streamline your business with Refrens! Simplify operations on one platform - profile management, lead tracking, invoicing, accounting, payments, and more. Elevate your online presence with a custom domain and showcase your work. Join the top freelancers and agencies using Refrens.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-14-kl.-16.49.13.png?media=1714509658",
@@ -2347,7 +2339,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21c48bb56d1119ff6c147"
         },
-        "number": 179,
         "title": "ChopShop",
         "description": "AI for Transforming Podcasts into Brief Video Segments. Utilize AI for effortlessly producing concise video snippets from your podcast content with a simple click. Craft TikTok videos, YouTube Shorts, Instagram Reels, Facebook content, and beyond.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-14-kl.-07.46.03.png?media=1714509658",
@@ -2364,7 +2355,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21c48bb56d1119ff6c148"
         },
-        "number": 180,
         "title": "Altered",
         "description": "Change Your Voice. The distinctive technology empowers you to transform your vocal expression into a wide array of meticulously selected pre-designed voices or craft your own, enabling the creation of captivating and polished voice presentations.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-14-kl.-07.42.39.png?media=1714509658",
@@ -2377,7 +2367,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21d61bb56d1119ff6c14a"
         },
-        "number": 191,
         "title": "Writing Hero",
         "description": "Elevate your writing game with our potent AI writing tools, supercharging your productivity. Our office productivity tool is your trusted companion for working smarter and more efficiently.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-02-kl.-11.03.15.png?media=1714509658",
@@ -2390,7 +2379,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21d61bb56d1119ff6c14b"
         },
-        "number": 192,
         "title": "ThemAIGuys",
         "description": "E-commerce SaaS AI solution designed to supercharge productivity and elevate profits for print-on-demand and ecommerce entrepreneurs. Tailored AI solutions empower you to optimize operations and achieve unparalleled success. With 25+ specialized AI tools, collaborative team access, asset saving, and easy favorites management, it's the ultimate resource for thriving businesses.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-02-kl.-10.53.57.png?media=1714509658",
@@ -2403,7 +2391,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21d61bb56d1119ff6c14c"
         },
-        "number": 193,
         "title": "Stack AI",
         "description": "Stack AI is an enterprise AI platform that enhances business operations by integrating artificial intelligence solutions. It provides tools for data analysis, predictive modeling, and process automation, empowering organizations to leverage AI for improved efficiency and decision-making.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Stack.png?media=1714509658",
@@ -2422,7 +2409,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21d61bb56d1119ff6c14d"
         },
-        "number": 194,
         "title": "Botpress",
         "description": "Create AI chat bots rapidly with ease using the first-ever next-generation chatbot builder, powered by OpenAI. Whether for your project or business, this builder allows you to construct ChatGPT-like bots that efficiently accomplish tasks. Simply provide a URL or document, and let generative AI handle the initial setup. Alternatively, choose from a wide selection of fully customizable templates, with over 100 options available.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Botpress.png?media=1714509658",
@@ -2435,7 +2421,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21d61bb56d1119ff6c14e"
         },
-        "number": 195,
         "title": "Writesonic",
         "description": "Writesonic is an AI platform that streamlines content creation and SEO optimization. It offers tools for generating articles, social media posts, and ad copy, along with advanced SEO insights. Writesonic supports real-time collaboration and customizable brand voice integration.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Writesonic.png?media=1714509658",
@@ -2454,7 +2439,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21d61bb56d1119ff6c14f"
         },
-        "number": 196,
         "title": "Coinrule",
         "description": "Coinrule empowers users to create and deploy automated trading bots effortlessly. With no coding required, you can follow expert investors, seize market opportunities, and trade across major exchanges securely. Coinrule's user-friendly interface allows you to set custom strategies based on popular indicators, ensuring smart fund allocation and maximizing profits while maintaining full control over your investment machine.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Coinrule.png?media=1714509658",
@@ -2467,7 +2451,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21d61bb56d1119ff6c150"
         },
-        "number": 197,
         "title": "Trade Ideas",
         "description": "The Must Have Stock Scanner for All Active Traders. A whole new visual perspective on scanning the market is provided by the Stock Racing technology. Greetings from the future of stock scanning, which Trade Ideas is the only business to provide.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/TradeIdeas.png?media=1714509658",
@@ -2480,7 +2463,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21d61bb56d1119ff6c151"
         },
-        "number": 198,
         "title": "Signal Stack",
         "description": "Transform your orders into notifications instantly. No coding is necessary. Any alert from any trading platform may be quickly, easily, and simply converted into an executed order in any brokerage account using SignalStack. Automatically.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/SignalStack.png?media=1714509658",
@@ -2493,7 +2475,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21d61bb56d1119ff6c152"
         },
-        "number": 199,
         "title": "Playground AI",
         "description": "Experience Playground AI, a free AI image creator crafted for creative ventures. It boasts AI-driven algorithms that can render images in diverse styles, including analog, pltn, geo2099, retrofuturism, olpntng, and water Genasi. Expect high-quality, photorealistic visuals with dynamic lighting and customization options, including 4K and 8K resolutions. Playground AI seamlessly integrates with Unreal Engine, Octane Render, and Studio Ghibli, catering to artists, social media managers, and designers seeking AI-generated images for various projects.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-09-kl.-07.48.16.png?media=1714509658",
@@ -2506,7 +2487,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21d61bb56d1119ff6c153"
         },
-        "number": 200,
         "title": "Riffusion",
         "description": "Riffusion, the real-time music generator, empowers musicians of all levels to create diverse compositions. Its diffusion algorithm ensures musical stability across various genres, from folk to jazz. Customize instruments and sounds for personalized compositions. Perfect for experienced musicians, novices, and music enthusiasts, Riffusion is your versatile music creation tool.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-09-kl.-11.30.32.png?media=1714509658",
@@ -2519,7 +2499,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21d61bb56d1119ff6c154"
         },
-        "number": 201,
         "title": "Piggy Magic",
         "description": "Piggy Magic, your AI-powered social story maker, effortlessly transforms your text into visually stunning videos and images. Share them on Instagram, TikTok, Facebook, Snapchat, and more. Create engaging quizzes optimized for mobile. Perfect for content creators, individuals, brands, and educators seeking captivating, shareable content. Piggy Magic simplifies content creation and maximizes engagement.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-09-kl.-11.26.22.png?media=1714509658",
@@ -2532,7 +2511,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21d61bb56d1119ff6c155"
         },
-        "number": 202,
         "title": "REimagineHome",
         "description": "REimagineHome, the AI-driven interior design tool, revolutionizes home design with rapid personalized concepts. With generative AI, it swiftly transforms empty spaces or revamps furnished ones, tailoring designs based on architecture, color preferences, and text input. Perfect for homeowners, designers, and real estate pros, REimagineHome simplifies the creation of stunning, AI-powered living spaces.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-09-kl.-11.03.59.png?media=1714509658",
@@ -2714,7 +2692,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e61bb56d1119ff6c165"
         },
-        "number": 203,
         "title": "Andi",
         "description": "Andi, the generative AI search engine, offers direct answers rather than mere links. It employs generative AI to filter and provide accurate summaries, delivering a conversational search experience akin to chatting with a 'smart friend.' Enjoy an ad-free and anonymous search, with additional features like reader-view mode, instant summaries, explanations, and content generation.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-09-kl.-07.55.07.png?media=1714509658",
@@ -2727,7 +2704,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e61bb56d1119ff6c166"
         },
-        "number": 204,
         "title": "Tutor AI",
         "description": "Tutor AI is a learning platform powered by artificial intelligence. Input any topic, and it will offer multiple learning options for your chosen subject.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-18.36.06.png?media=1714509658",
@@ -2740,7 +2716,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e61bb56d1119ff6c167"
         },
-        "number": 205,
         "title": "Boomy",
         "description": "Unlock your creative potential with Boomy AI. Effortlessly compose original songs in seconds, regardless of your musical background. Share your creations on streaming platforms and earn royalties. Join a vibrant global community of artists harnessing the power of generative music to fuel their inspiration.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-09-kl.-07.38.05.png?media=1714509658",
@@ -2753,7 +2728,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e61bb56d1119ff6c168"
         },
-        "number": 206,
         "title": "ChatGPT by OpenAI",
         "description": "ChatGPT by OpenAI is the best known and most popular AI chatbot available. It has a lot of features, including GPT-3.5 & GPT-4 language models, text generation and AI writing features, problem solving, code assistant, and a lot more. It is free, but they also have a plus subscription available.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/04/ChatGPT-chatbot-insidr.ai-ai-tools.png?media=1714509658",
@@ -2766,7 +2740,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e61bb56d1119ff6c169"
         },
-        "number": 207,
         "title": "Validator AI",
         "description": "Embark on your entrepreneurial journey at no cost. Share your startup idea with our AI mentor, receiving a complimentary analysis. Engage in unlimited conversations with our AI mentor chatbot, gaining invaluable insights for launching your startup. Start your path to success today, completely free of charge.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-09.05.45.png?media=1714509658",
@@ -2779,7 +2752,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e61bb56d1119ff6c16a"
         },
-        "number": 208,
         "title": "Dall-E 2",
         "description": "OpenAI's DALL·E 2 elevates image and art creation from text descriptions. With 4x higher resolution and safety measures, it's a powerful tool for artists, content creators, and researchers. Unleash creativity, generate lifelike images, and explore the future of AI-driven creative expression. Now available in beta, DALL·E 2 redefines creative possibilities.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-08.59.11.png?media=1714509658",
@@ -2792,7 +2764,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e61bb56d1119ff6c16b"
         },
-        "number": 209,
         "title": "Stable Diffusion",
         "description": "Stable Diffusion is a versatile solution for creating detailed images from text descriptions, offering inpainting, outpainting, and text-guided image translations. Craft tailored visuals for marketing. Revive and extend images. Embark on unique image transformations.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-08.52.45.png?media=1714509658",
@@ -2809,7 +2780,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e61bb56d1119ff6c16c"
         },
-        "number": 210,
         "title": "Midjourney Prompt Helper",
         "description": "A user-friendly open-source tool that simplifies the visual exploration of styles and intricate MidJourney prompts.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-08.49.40.png?media=1714509658",
@@ -2822,7 +2792,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e61bb56d1119ff6c16d"
         },
-        "number": 211,
         "title": "Codeium",
         "description": "Unlock your coding superpower with a free AI-powered toolkit for developers. Skip the API wrappers; we offer in-house models and infrastructure. Enjoy autocomplete and search across all your IDEs. We support 70+ languages and 40+ editors, with more on the way. Supercharge your coding with our modern, AI-driven extension.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-08.29.18.png?media=1714509658",
@@ -2835,7 +2804,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e61bb56d1119ff6c16e"
         },
-        "number": 212,
         "title": "Midjourney",
         "description": "Midjourney: Elevating Imagination with AI and Design. Unlock creativity with our expert team, hailing from prestigious institutions. We merge design, AI, and human infrastructure for groundbreaking thought mediums. Explore our diverse portfolio, from lifelike cityscapes to abstract art and virtual reality. Ideal for artists, researchers, and innovators pushing AI's creative limits.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-08.16.27.png?media=1714509658",
@@ -2854,7 +2822,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e61bb56d1119ff6c16f"
         },
-        "number": 213,
         "title": "Tome",
         "description": "Tome: AI Idea Transformer. Craft, refine, and enhance ideas effortlessly. Generate one-pagers, presentations, and more from prompts. Fine-tune tone, phrasing, and visuals with AI. Easily transform existing work for depth and clarity. Unleash your creativity with Tome.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-08.11.28.png?media=1714509658",
@@ -2867,7 +2834,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e61bb56d1119ff6c170"
         },
-        "number": 214,
         "title": "Namelix",
         "description": "Namelix: Your AI Business Name Generator. Get unique, catchy names with customizable filters. Save favorites for smarter suggestions over time.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-08.01.07.png?media=1714509658",
@@ -2880,7 +2846,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e61bb56d1119ff6c171"
         },
-        "number": 215,
         "title": "BingChat",
         "description": "Bing Chat, powered by OpenAI's advanced machine learning and language ai model system GPT-4, boasts a range of features that set it apart. Notably, Bing AI Chatbot has access to the internet, enabling it to function as a search engine, providing information on current events. The chatbot offers this functionality for free, making it easily accessible to all users.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Skjermbilde-2023-08-21-kl.-20.55.39.png?media=1714509658",
@@ -2893,7 +2858,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e61bb56d1119ff6c172"
         },
-        "number": 216,
         "title": "Google Bard",
         "description": "Google has been actively engaged in the AI race for a significant period, having implemented a range of AI features across its product portfolio. Following an initial product demonstration setback, Bard, powered by the PaLM 2 model, has emerged from the shadow of LaMDA to execute user instructions effectively.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/GoogleBard.png?media=1714509658",
@@ -2906,7 +2870,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e68bb56d1119ff6c173"
         },
-        "number": 203,
         "title": "Andi",
         "description": "Andi, the generative AI search engine, offers direct answers rather than mere links. It employs generative AI to filter and provide accurate summaries, delivering a conversational search experience akin to chatting with a 'smart friend.' Enjoy an ad-free and anonymous search, with additional features like reader-view mode, instant summaries, explanations, and content generation.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-09-kl.-07.55.07.png?media=1714509658",
@@ -2919,7 +2882,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e68bb56d1119ff6c174"
         },
-        "number": 204,
         "title": "Tutor AI",
         "description": "Tutor AI is a learning platform powered by artificial intelligence. Input any topic, and it will offer multiple learning options for your chosen subject.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-18.36.06.png?media=1714509658",
@@ -2932,7 +2894,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e68bb56d1119ff6c175"
         },
-        "number": 205,
         "title": "Boomy",
         "description": "Unlock your creative potential with Boomy AI. Effortlessly compose original songs in seconds, regardless of your musical background. Share your creations on streaming platforms and earn royalties. Join a vibrant global community of artists harnessing the power of generative music to fuel their inspiration.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-09-kl.-07.38.05.png?media=1714509658",
@@ -2945,7 +2906,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e68bb56d1119ff6c176"
         },
-        "number": 206,
         "title": "ChatGPT by OpenAI",
         "description": "ChatGPT by OpenAI is the best known and most popular AI chatbot available. It has a lot of features, including GPT-3.5 & GPT-4 language models, text generation and AI writing features, problem solving, code assistant, and a lot more. It is free, but they also have a plus subscription available.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/04/ChatGPT-chatbot-insidr.ai-ai-tools.png?media=1714509658",
@@ -2958,7 +2918,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e68bb56d1119ff6c177"
         },
-        "number": 207,
         "title": "Validator AI",
         "description": "Embark on your entrepreneurial journey at no cost. Share your startup idea with our AI mentor, receiving a complimentary analysis. Engage in unlimited conversations with our AI mentor chatbot, gaining invaluable insights for launching your startup. Start your path to success today, completely free of charge.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-09.05.45.png?media=1714509658",
@@ -2971,7 +2930,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e68bb56d1119ff6c178"
         },
-        "number": 208,
         "title": "Dall-E 2",
         "description": "OpenAI's DALL·E 2 elevates image and art creation from text descriptions. With 4x higher resolution and safety measures, it's a powerful tool for artists, content creators, and researchers. Unleash creativity, generate lifelike images, and explore the future of AI-driven creative expression. Now available in beta, DALL·E 2 redefines creative possibilities.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-08.59.11.png?media=1714509658",
@@ -2984,7 +2942,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e68bb56d1119ff6c179"
         },
-        "number": 209,
         "title": "Stable Diffusion",
         "description": "Stable Diffusion is a versatile solution for creating detailed images from text descriptions, offering inpainting, outpainting, and text-guided image translations. Craft tailored visuals for marketing. Revive and extend images. Embark on unique image transformations.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-08.52.45.png?media=1714509658",
@@ -3001,7 +2958,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e68bb56d1119ff6c17a"
         },
-        "number": 210,
         "title": "Midjourney Prompt Helper",
         "description": "A user-friendly open-source tool that simplifies the visual exploration of styles and intricate MidJourney prompts.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-08.49.40.png?media=1714509658",
@@ -3014,7 +2970,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e68bb56d1119ff6c17b"
         },
-        "number": 211,
         "title": "Codeium",
         "description": "Unlock your coding superpower with a free AI-powered toolkit for developers. Skip the API wrappers; we offer in-house models and infrastructure. Enjoy autocomplete and search across all your IDEs. We support 70+ languages and 40+ editors, with more on the way. Supercharge your coding with our modern, AI-driven extension.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-08.29.18.png?media=1714509658",
@@ -3027,7 +2982,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e68bb56d1119ff6c17c"
         },
-        "number": 212,
         "title": "Midjourney",
         "description": "Midjourney: Elevating Imagination with AI and Design. Unlock creativity with our expert team, hailing from prestigious institutions. We merge design, AI, and human infrastructure for groundbreaking thought mediums. Explore our diverse portfolio, from lifelike cityscapes to abstract art and virtual reality. Ideal for artists, researchers, and innovators pushing AI's creative limits.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-08.16.27.png?media=1714509658",
@@ -3046,7 +3000,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e68bb56d1119ff6c17d"
         },
-        "number": 213,
         "title": "Tome",
         "description": "Tome: AI Idea Transformer. Craft, refine, and enhance ideas effortlessly. Generate one-pagers, presentations, and more from prompts. Fine-tune tone, phrasing, and visuals with AI. Easily transform existing work for depth and clarity. Unleash your creativity with Tome.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-08.11.28.png?media=1714509658",
@@ -3059,7 +3012,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e68bb56d1119ff6c17e"
         },
-        "number": 214,
         "title": "Namelix",
         "description": "Namelix: Your AI Business Name Generator. Get unique, catchy names with customizable filters. Save favorites for smarter suggestions over time.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-08-kl.-08.01.07.png?media=1714509658",
@@ -3072,7 +3024,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e68bb56d1119ff6c17f"
         },
-        "number": 215,
         "title": "BingChat",
         "description": "Bing Chat, powered by OpenAI's advanced machine learning and language ai model system GPT-4, boasts a range of features that set it apart. Notably, Bing AI Chatbot has access to the internet, enabling it to function as a search engine, providing information on current events. The chatbot offers this functionality for free, making it easily accessible to all users.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Skjermbilde-2023-08-21-kl.-20.55.39.png?media=1714509658",
@@ -3085,7 +3036,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21e68bb56d1119ff6c180"
         },
-        "number": 216,
         "title": "Google Bard",
         "description": "Google has been actively engaged in the AI race for a significant period, having implemented a range of AI features across its product portfolio. Following an initial product demonstration setback, Bard, powered by the PaLM 2 model, has emerged from the shadow of LaMDA to execute user instructions effectively.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/GoogleBard.png?media=1714509658",
@@ -3453,7 +3403,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21f9dbb56d1119ff6c19e"
         },
-        "number": 255,
         "title": "PlayHT",
         "description": "AI-powered text to voice generator. Generate realistic Text to Speech (TTS) audio using our online AI Voice Generator and the best synthetic voices. Instantly convert text in to natural-sounding speech and download as MP3 and WAV audio files.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/PlayHT.png?media=1714509658",
@@ -3466,7 +3415,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21f9dbb56d1119ff6c19f"
         },
-        "number": 256,
         "title": "DeepBrain",
         "description": "Instantly create AI-generated videos with simple writing using the 99% Reality AI Avatar. Create realistic looking AI videos with ease. To obtain your first AI video in no more than five minutes, simply prepare your script and use the Text-to-Speech tool.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/DeepBrain.png?media=1714509658",
@@ -3484,7 +3432,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21f9dbb56d1119ff6c1a0"
         },
-        "number": 257,
         "title": "Synthesia",
         "description": "Synthesia is an AI video generation platform that allows users to create professional-quality videos with AI avatars and voiceovers in over 130 languages. It simplifies video creation for training, marketing, and communications, enabling scalable and cost-effective production without the need for traditional video equipment.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/07/Synthesia.png?media=1714509658",
@@ -3505,7 +3452,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21f9dbb56d1119ff6c1a1"
         },
-        "number": 258,
         "title": "LetsAsk.AI",
         "description": "ChatGPT for your website. Use a chatbot programmed to respond to queries from customers or staff members right away. Answer customer questions easily. The platform enables you to completely design your chatbot to match the voice and tone of your brand and to fit it to certain use cases and business requirements.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/LetsAskAI.png?media=1714509658",
@@ -3518,7 +3464,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21f9dbb56d1119ff6c1a2"
         },
-        "number": 259,
         "title": "Wonderchat",
         "description": "Create an AI chatbot right away using your knowledge base. Create a bespoke chatbot powered by ChatGPT in 5 minutes by sharing the URL to your website or by uploading any PDF file.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Wonderchat.png?media=1714509658",
@@ -3531,7 +3476,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21f9dbb56d1119ff6c1a3"
         },
-        "number": 260,
         "title": "Hiver",
         "description": "Customer support made easy with AI. Provide quick and personalized support. Run the software from inside Gmail.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Hiver.png?media=1714509658",
@@ -3544,7 +3488,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21f9dbb56d1119ff6c1a4"
         },
-        "number": 261,
         "title": "Flatlogic",
         "description": "By utilizing OpenAI's natural language processing capabilities, Flatlogic offers a special integration that creates a database schema depending on the user's app description. Then, in a matter of minutes, the Flatlogic Full-Stack Web Generator produces a finished web application.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Flatlogic.png?media=1714509658",
@@ -3562,7 +3505,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21f9dbb56d1119ff6c1a5"
         },
-        "number": 262,
         "title": "Tinq.ai",
         "description": "A set of easy-to-use & cutting-edge NLP APIs. Popular APIs: Text Generation - Rewriter/Paraphraser Summarizer Integrate text analysis that is quick and strong into your apps. From topic categorization to sentiment analysis and entity extraction, we've got you covered. Make it happen in a matter of days, not months! Text analysis: Plagiarism Checker; Custom classifiers; Sentiment Analysis; Named-entity Recognition.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Tinq-ai.png?media=1714509658",
@@ -3575,7 +3517,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21f9dbb56d1119ff6c1a6"
         },
-        "number": 263,
         "title": "Vwo",
         "description": "Turn your visitors into paying customers. Set up your first experiment right away.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Vwo.png?media=1714509658",
@@ -3588,7 +3529,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21f9dbb56d1119ff6c1a7"
         },
-        "number": 264,
         "title": "Parsio",
         "description": "Utilize a document parser driven by AI to automate data extraction. Automatically extract structured data from your PDFs, emails, and other documents.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Pariso.png?media=1714509658",
@@ -3601,7 +3541,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21f9dbb56d1119ff6c1a8"
         },
-        "number": 265,
         "title": "Semrush",
         "description": "Utilize internet marketing to achieve quantifiable outcomes. Utilize a single tool to perform SEO, content marketing, competition analysis, PPC, and social media marketing.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Semrush.png?media=1714509658",
@@ -3614,7 +3553,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21f9dbb56d1119ff6c1a9"
         },
-        "number": 266,
         "title": "Morningscore",
         "description": "Morningscore is one of the best all-in-one SEO tool available. Easily fix your website health and optimize SEO and rankings with their gamified SEO tool.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Morningscore.png?media=1714509658",
@@ -3627,7 +3565,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b21f9dbb56d1119ff6c1aa"
         },
-        "number": 267,
         "title": "INK",
         "description": "AI Content Marketing without Negatively affecting Your Brand. AI content is being strictly prohibited by Google and other sites. INK for all can find it. There is now an all-encompassing AI Content Platform that prioritizes security.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/INK.png?media=1714509658",
@@ -3640,7 +3577,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b22003bb56d1119ff6c1ac"
         },
-        "number": 268,
         "title": "SinCode",
         "description": "SinCode humanize your AI written content so you don’t get negative ratings from Google. SinCode will help you boost your SEO and all types of written content. Create SEO optimized plagiarism-free content for your blog, articles, website, email and all types of written content 10x faster.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/07/SinCode.png?media=1714509658",
@@ -3660,7 +3596,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b22003bb56d1119ff6c1ad"
         },
-        "number": 269,
         "title": "TinyEinstein",
         "description": "TinyEinstein's AI marketing manager can help you develop your Shopify business 10x more quickly. One of the best AI email marketing platforms for ecommerce.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/05/tinyeinstein-ai-email-writer-insidr.png?media=1714509658",
@@ -3673,7 +3608,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b22003bb56d1119ff6c1ae"
         },
-        "number": 270,
         "title": "Copy.ai",
         "description": "Copy.ai is an AI-driven platform designed to enhance marketing and sales workflows. It automates content creation, ad copy generation, and sales prospecting, providing scalable solutions for businesses to improve efficiency and productivity across various tasks.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/07/Skjermbilde-2024-08-05-kl.-08.14.05.png?media=1714509658",
@@ -3694,7 +3628,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b22003bb56d1119ff6c1af"
         },
-        "number": 271,
         "title": "Zapier",
         "description": "Zapier's AI Chatbot tool empowers users to effortlessly create personalized, AI-powered chatbots leveraging the capabilities of GPT. Crafting a chatbot using this tool is a straightforward process. Users simply need to provide a name, an optional greeting, and a prompt placeholder to guide chatters on how to engage with the bot. The key element is the directive, where users instruct the chatbot on its identity, knowledge, and desired responses.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Zapier.png?media=1714509658",
@@ -3707,7 +3640,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b22003bb56d1119ff6c1b0"
         },
-        "number": 272,
         "title": "Growthbar",
         "description": "Write perfect SEO-friendly content for blog posts, website pages, and articles with AI. Make content that google loves in no time.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Growthbar.png?media=1714509658",
@@ -3720,7 +3652,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b22003bb56d1119ff6c1b1"
         },
-        "number": 273,
         "title": "CTRify",
         "description": "First AI-Powered SEO Action Platform Create websites that rank on Google by just giving one keyword to the Artificial Intelligence. Boost your SERPs rankings, organic CTR, Dwell time and Pogo Sticking thanks to our organic traffic from millions of real Desktop and Mobile devices connected from residential IPs of top Mobile Carriers from all locations of the World.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/CTRify.png?media=1714509658",
@@ -3733,7 +3664,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b22003bb56d1119ff6c1b2"
         },
-        "number": 274,
         "title": "Kafkai",
         "description": "Kafkai is a machine-learning algorithm that can write articles from scratch. Cutting-edge technology for marketers and SEOs.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Kafkai.png?media=1714509658",
@@ -3746,7 +3676,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b22003bb56d1119ff6c1b3"
         },
-        "number": 275,
         "title": "SpinRewriter",
         "description": "Get unique content with Spinrewriter. Watch how to rewrite a single article into 500 articles in 45 seconds. With ENL technology, Spin Rewriter is the perfect tool for SEO specialists that need unique, human-quality content to rank higher on Google.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/SpinRewriter.png?media=1714509658",
@@ -3759,7 +3688,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b22003bb56d1119ff6c1b4"
         },
-        "number": 276,
         "title": "LongShot",
         "description": "Create blogs that humans and search engines love using Artificial intelligence. LongShot is an AI writing assistant that helps you and your team create helpful blogs that rank on Google.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Longshot.png?media=1714509658",
@@ -3772,7 +3700,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b22003bb56d1119ff6c1b5"
         },
-        "number": 277,
         "title": "Typli.ai",
         "description": "The most intuitive A.I Content tool which combines AI Writing and an SEO Assistant.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Typli.png?media=1714509658",
@@ -3785,7 +3712,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b22003bb56d1119ff6c1b6"
         },
-        "number": 278,
         "title": "Mangools",
         "description": "Mangools is an amazing SEO tool for finding the best keywords, SERP for any location, ranking, backlinks and competition spying.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Mangools.png?media=1714509658",
@@ -3798,7 +3724,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b22003bb56d1119ff6c1b7"
         },
-        "number": 279,
         "title": "RankRanger",
         "description": "Drive organic growth with the help of this All-in-One SEO tool. Professional SEO Software's unique insights, competitor analysis, and unmatched progress monitoring.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/RankRanger.png?media=1714509658",
@@ -3811,7 +3736,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b22003bb56d1119ff6c1b8"
         },
-        "number": 280,
         "title": "Cohesive",
         "description": "Use the most advanced AI editor to produce extraordinary stuff. Put an end to ChatGPT prompt issues. With Cohesive, you may create, modify, and publish without difficulty.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Cohesive.png?media=1714509658",
@@ -3993,7 +3917,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b220bcbb56d1119ff6c1c8"
         },
-        "number": 294,
         "title": "Wordhero",
         "description": "Wordhero is for writers, marketers and business owners. Write great content in no time with just a few clicks. Texts for website, blogs, marketing copy, and anything else.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Wordhero.png?media=1714509658",
@@ -4006,7 +3929,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b220bcbb56d1119ff6c1c9"
         },
-        "number": 295,
         "title": "Linguix",
         "description": "Linguix is an AI writing assistant that will help you generate content for all marketing purposes, as well as sales, HR, support, and more. Besides creating create content, it comes with a grammar checkes that will make sure the writing looks flawless.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Linguix.png?media=1714509658",
@@ -4019,7 +3941,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b220bcbb56d1119ff6c1ca"
         },
-        "number": 296,
         "title": "Botowski",
         "description": "Botowski is your new personal AI copywriter.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Botowski.png?media=1714509658",
@@ -4032,7 +3953,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b220bcbb56d1119ff6c1cb"
         },
-        "number": 297,
         "title": "Veg3",
         "description": "Join the beta test for the world's first vegan artificial intelligence marketing assistant.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Veg3.png?media=1714509658",
@@ -4045,7 +3965,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b220bcbb56d1119ff6c1cc"
         },
-        "number": 298,
         "title": "EasyPeasy",
         "description": "Get your copywriting done faster and easier with this AI tool. You can also use the AI avatar generator to generate avatars. Easy-Peasy.AI believes that everyone has a story to tell. With the AI copywriting tools, they help you tell your story in the most engaging way possible.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/EasyPeasy.png?media=1714509658",
@@ -4058,7 +3977,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b220bcbb56d1119ff6c1cd"
         },
-        "number": 299,
         "title": "Serpstat",
         "description": "Serpstat is one of the best growth hacking tools for SEO, Marketing, PPC and more. Optimize SEO with serpstat.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Serpstat.png?media=1714509658",
@@ -4071,7 +3989,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b220bcbb56d1119ff6c1ce"
         },
-        "number": 300,
         "title": "SERanking",
         "description": "SERanking is your all-in-one SEO tool. Accurate keyword rank tracking, PPC/SEO competition analysis, website audits, backlink checking and monitoring.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/SERanking.png?media=1714509658",
@@ -4084,7 +4001,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b220bcbb56d1119ff6c1cf"
         },
-        "number": 301,
         "title": "VirtuLook",
         "description": "Virtulook is an AI-driven image generator that empowers users to produce fantastic product photos through simple text or images, saving image creation costs and enhancing product conversion rates.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/TAkXUVU3YulKEbSH0jKQ5ob3oQxdAuOtceOL7x9h.webp?media=1714509658",
@@ -4097,7 +4013,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b220bcbb56d1119ff6c1d0"
         },
-        "number": 302,
         "title": "LinkWhisper",
         "description": "LinkWhisper helps you build internal links. Make it easy and seamless to build internal links and optimize SEO.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/LinkWhisper.png?media=1714509658",
@@ -4110,7 +4025,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b220bcbb56d1119ff6c1d1"
         },
-        "number": 303,
         "title": "Rankmath",
         "description": "RankMath is a powerful wordpress plugin for SEO. Optimize your content with built in suggestions, and SEO best-practice. Recommended by some of the best SEO-softwares.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/RankMath.png?media=1714509658",
@@ -4123,7 +4037,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b220bcbb56d1119ff6c1d2"
         },
-        "number": 304,
         "title": "GetGenie",
         "description": "GetGenie is your all-in-one SEO AI-assistant.By consolidating all the capabilities you need into a single WordPress application, GetGenie AI works like magic, saving you time and money on 10+ other tools. Get ahead of the competition with SERP competition research and optimize your SEO game. AI-supported blog posts and sales copy, utilize SEO opportunities with AI-powered SEO keyword analysis.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/07/GetGenie.png?media=1714509658",
@@ -4142,7 +4055,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b220bcbb56d1119ff6c1d3"
         },
-        "number": 305,
         "title": "Simplified",
         "description": "Simplified AI Writer is a ai copywriting assistant that generates high-quality content for blogs, articles, product descriptions, websites & social media.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Simplified.png?media=1714509658",
@@ -4155,7 +4067,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b220bcbb56d1119ff6c1d4"
         },
-        "number": 306,
         "title": "CopyMonkey",
         "description": "CopyMonkey generates and optimizes Amazon listings in seconds. AI helps place all of the important keywords in your Amazon listing to get you ranking organically on the first page.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/CopyMonkey.png?media=1714509658",
@@ -4168,7 +4079,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2212dbb56d1119ff6c1d6"
         },
-        "number": 307,
         "title": "Creaitor",
         "description": "Creaitor helps you write content in a more powerful, emotionally expressive way.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Creaitor-ai.png?media=1714509658",
@@ -4181,7 +4091,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2212dbb56d1119ff6c1d7"
         },
-        "number": 308,
         "title": "WiziShop",
         "description": "Use WiziShop's Artificial Intelligence to write your e-commerce product descriptions, find inspiration for your future articles, easily go international, and generate more traffic to your store.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/WiziShop.png?media=1714509658",
@@ -4194,7 +4103,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2212dbb56d1119ff6c1d8"
         },
-        "number": 309,
         "title": "ParagraphAI",
         "description": "ParagraphAI is an AI Writing App that writes clear, concise, and error-free content.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/ParagraphAI.png?media=1714509658",
@@ -4207,7 +4115,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2212dbb56d1119ff6c1d9"
         },
-        "number": 310,
         "title": "Sudowrite",
         "description": "Bust writer’s block with our magical writing AI. Your always-available brainstorm buddy. Beta feedback without having to find beta readers. “Show, not tell”? They got a button for that.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/SudoWrite.png?media=1714509658",
@@ -4220,7 +4127,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2212dbb56d1119ff6c1da"
         },
-        "number": 311,
         "title": "Quillbot",
         "description": "Quillbot will rewrite your text. Start for free by writing or pasting something and then clicking Paraphrase.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/QuillBot.png?media=1714509658",
@@ -4233,7 +4139,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2212dbb56d1119ff6c1db"
         },
-        "number": 312,
         "title": "Paraphrase Tool",
         "description": "Paraphrase Tool uses AI to produce variations of your text in more than 100+ languages.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Paraphrase-Tool.png?media=1714509658",
@@ -4246,7 +4151,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2212dbb56d1119ff6c1dc"
         },
-        "number": 313,
         "title": "Rythmex",
         "description": "Use the online Rythmex Converter to convert audio to text. Transcribing audio to text is simple, quick, and accurate.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Rythmex.png?media=1714509658",
@@ -4259,7 +4163,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2212dbb56d1119ff6c1dd"
         },
-        "number": 314,
         "title": "Opus Clip",
         "description": "Transform extended videos into 10 impactful clips effortlessly with Opus Clip, a generative AI video solution fueled by OpenAI. Enhance your content creation speed tenfold. Share high-quality short videos regularly to enhance visibility, attract followers, expedite your progress, and boost earnings.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/OpusClip.png?media=1714509658",
@@ -4272,7 +4175,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2212dbb56d1119ff6c1de"
         },
-        "number": 315,
         "title": "InVideo",
         "description": "Create professional videos with ease. Over 6000+ templates, 8m+ stock media, AI text-to-video, and video editor features that can be quickly customized even by individuals without prior knowledge, InVideo makes the process of creating videos simple.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/07/invideo-ai.png?media=1714509658",
@@ -4291,7 +4193,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2212dbb56d1119ff6c1df"
         },
-        "number": 316,
         "title": "Munch",
         "description": "Automagically Turn long-form vids into data-driven short clips for social media. Munch generates exposure and engagement by harvesting top interest from TikTok, IG, YT, and FB users and applying it to your AI-generated clips.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/04/Munch-ai-video-generator-tool.png?media=1714509658",
@@ -4304,7 +4205,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2212dbb56d1119ff6c1e0"
         },
-        "number": 317,
         "title": "VidlQ",
         "description": "Boost your YouTube views with AI. Get insights and guidance to keep your channel growing.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/VidlQ.png?media=1714509658",
@@ -4317,7 +4217,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2212dbb56d1119ff6c1e1"
         },
-        "number": 318,
         "title": "Submagic",
         "description": "Transform your videos with subtitles powered by AI. Automatically created subtitles with the ideal emojis and intelligently highlighted phrases. Good looking highlighted text for social media videos automatically.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Submagic.png?media=1714509658",
@@ -4330,7 +4229,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2212dbb56d1119ff6c1e2"
         },
-        "number": 319,
         "title": "Listnr",
         "description": "AI Voice Generator with over 600+ voiceovers in 80+ languages, go from Text to Voice in seconds, export your voices easily in MP3 or WAV format.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Listnr.png?media=1714509658",
@@ -4701,7 +4599,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b221e2bb56d1119ff6c200"
         },
-        "number": 346,
         "title": "DimeADozen.AI",
         "description": "AI-based business concept validation. For any startup, market research enabled by AI. Utilize AI to quickly discover how your company may prosper and how to enter any industry.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/DimeADozen-ai.png?media=1714509658",
@@ -4714,7 +4611,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b221e2bb56d1119ff6c201"
         },
-        "number": 347,
         "title": "IdeaBuddy",
         "description": "Bring your business idea to life. All-in-one business planning software that helps you turn your great idea into a successful business.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/IdeaBuddy.png?media=1714509658",
@@ -4727,7 +4623,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b221e2bb56d1119ff6c202"
         },
-        "number": 348,
         "title": "Dux-Soup",
         "description": "Linkedin automation becomes easy with dux-soup. Handle your entire sales pipeline, track performance and book more sales meetings.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Dux-Soup.png?media=1714509658",
@@ -4740,7 +4635,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b221e2bb56d1119ff6c203"
         },
-        "number": 349,
         "title": "Orimon",
         "description": "Create your own AI chatbot in a matter of minutes. Engage your audience in conversation with near-human-like capabilities with powerful conversational AI for sales. More than 120 languages. Powered by the No. 1 conversational AI for enhancing sales, Oriserve, from Google and OpenAI’s chatGPT3.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Orimon-ai.png?media=1714509658",
@@ -4753,7 +4647,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b221e2bb56d1119ff6c204"
         },
-        "number": 350,
         "title": "Convolo",
         "description": "Convolo is one of the best sales tools for businesses. Tools for communication that increase sales. Boost Inbound & Outbound Campaign ROI: Call each new inbound lead within a minute. Reach More Prospects With Your Outbound Calling Campaigns.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Convolo.png?media=1714509658",
@@ -4766,7 +4659,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b221e2bb56d1119ff6c205"
         },
-        "number": 351,
         "title": "RepliQ",
         "description": "Attract more meetings by hooking your prospects. With customised video, you can have a greater effect in less time without having to deal with the trouble of making individual movies. RepliQ gives you the ability to provide personalized messages that produce results while enabling you to interact with your audience in your cold outreach on a whole new level.from only one product picture.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/RepliQ.png?media=1714509658",
@@ -4779,7 +4671,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b221e2bb56d1119ff6c206"
         },
-        "number": 352,
         "title": "Mubert",
         "description": "Mubert is a new royalty-free music ecosystem for content creators, brands and developers. High-Quality Music Can Elevate Your Content.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Mubert.png?media=1714509658",
@@ -4792,7 +4683,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b221e2bb56d1119ff6c207"
         },
-        "number": 353,
         "title": "SheetAI",
         "description": "Available for Google Sheets and Excel (Coming Soon) Skip the learning and get straight to work. Use AI to transform your text instructions into a Google Sheet formula quickly. (Going live in 2-3 weeks)",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/SheetAI.png?media=1714509658",
@@ -4805,7 +4695,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b221e2bb56d1119ff6c208"
         },
-        "number": 354,
         "title": "Humata",
         "description": "Upload a PDF and get answers from it. Create Reports 100X Faster. Understand Technical Documents 100X Faster. Analyze Legal Documents 100X Faster.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Humata.png?media=1714509658",
@@ -4818,7 +4707,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b221e2bb56d1119ff6c209"
         },
-        "number": 355,
         "title": "Otta AI",
         "description": "Capture and share insights from your meetings. Otter records meetings, take notes in real-time, and generates an automated summary to share with everyone and to help you remember everything.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Otter-ai.png?media=1714509658",
@@ -4831,7 +4719,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b221e2bb56d1119ff6c20a"
         },
-        "number": 356,
         "title": "Guidde",
         "description": "Explain the most complex flows in seconds with AI generated video documentation. AI can magically produce beautiful how-to tutorials. AI can magically produce beautiful SOPs. The generative AI platform for business, guidde, enables your team to produce video documentation 11x more quickly.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Guidde.png?media=1714509658",
@@ -4844,7 +4731,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b221e2bb56d1119ff6c20b"
         },
-        "number": 357,
         "title": "Writelytic",
         "description": "Unlock the power of effortless AI writing, no prompt engineering required. Leave generic content in the past and harness AI's potential to craft compelling, high-converting content in seconds—whether it's blog posts or digital ads. Your personal AI copywriter understands your needs and transforms them into effective, goal-specific marketing copy. Save big on prompt engineering costs.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/10/Skjermbilde-2023-10-05-kl.-09.24.53.png?media=1714509658",
@@ -4857,7 +4743,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b221e2bb56d1119ff6c20c"
         },
-        "number": 358,
         "title": "Elastic Email",
         "description": "Elastic email is an email marketing platform that works great for email automations, campaigns, building signup forms, landingpages, and analytics.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/ElasticEmail.png?media=1714509658",
@@ -4870,7 +4755,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2225cbb56d1119ff6c20e"
         },
-        "number": 359,
         "title": "Durable",
         "description": "Durable builds you a website in just 30 seconds using AI. It instantly designs your website, finds professional images, and writes copy for you in seconds. Durable also helps you get traffic; the AI Assistant can create promotions, marketing plans, client responses, or help you navigate the platform.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Durable.png?media=1714509658",
@@ -4883,7 +4767,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2225cbb56d1119ff6c20f"
         },
-        "number": 360,
         "title": "Mokker AI",
         "description": "Background replacement with AI. Instantaneous professional product photographs from only one product picture.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/MokkerAI.png?media=1714509658",
@@ -4896,7 +4779,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2225cbb56d1119ff6c210"
         },
-        "number": 361,
         "title": "Elementor AI",
         "description": "Elementor AI lets you use AI to build and customize wordpress websites. Elementor is the best wordpress theme builder with the most possible interactions and tools available. Your all-in-one solution for wordpress websites.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/06/elementor-AI-website-builder-insidr.png?media=1714509658",
@@ -4909,7 +4791,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2225cbb56d1119ff6c211"
         },
-        "number": 362,
         "title": "Coverdoc.ai",
         "description": "Supercharge your job search with AI-Powered Cover Letters! Input job details, your style preferences, and LinkedIn profile link. In minutes, receive a personalized cover letter in your inbox, free from writer's block. Edit effortlessly in Google Docs and export to various formats. Elevate your application game, 10x faster.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/09/Skjermbilde-2023-09-28-kl.-12.03.13.png?media=1714509658",
@@ -4922,7 +4803,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2225cbb56d1119ff6c212"
         },
-        "number": 363,
         "title": "CodeDesign",
         "description": "AI Website Creator. Within Minutes, Build and Deploy! With only a single command, our AI-powered website builder can help you launch, host, and validate your next website.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/CodeDesign-ai.png?media=1714509658",
@@ -4935,7 +4815,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2225cbb56d1119ff6c213"
         },
-        "number": 364,
         "title": "PageGenie",
         "description": "Instantly create a landing page from your product concept. With the help of AI, PageGenie converts your prompt into a complete landing page.Spend less time looking and get quick answers from all of your material.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/PageGenie.png?media=1714509658",
@@ -4948,7 +4827,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2225cbb56d1119ff6c214"
         },
-        "number": 365,
         "title": "Systeme.io",
         "description": "Systeme.io is an all-in-one business platform that helps entrepreneurs streamline their operations and grow their business. The platform offers features such as website building, course creation, and project management, all in one place. With Systeme.io, entrepreneurs can save time and effort by managing all aspects of their business from one central location, resulting in increased productivity and growth.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Systeme.png?media=1714509658",
@@ -4961,7 +4839,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2225cbb56d1119ff6c215"
         },
-        "number": 366,
         "title": "Duda",
         "description": "Duda is a website builder for digital marketing businesses. This no-code platform is designed for marketing agencies that will cover all marketing needs.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Duda.png?media=1714509658",
@@ -4974,7 +4851,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2225cbb56d1119ff6c216"
         },
-        "number": 367,
         "title": "SiteGround",
         "description": "Get ultrafast web hosting with siteground. Buy domain for fair prices and never worry about hosting issues.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/SiteGround.png?media=1714509658",
@@ -4987,7 +4863,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2225cbb56d1119ff6c217"
         },
-        "number": 368,
         "title": "Phonesites",
         "description": "PhoneSites is a mobile website builder that makes it easy for businesses to create and manage a professional-looking mobile website. The platform offers a range of templates, customization options, and mobile-responsive design to ensure a seamless user experience on any device. With PhoneSites, businesses can reach a wider audience, improve their online visibility, and boost their sales by having a mobile-optimized website.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Phonesites.png?media=1714509658",
@@ -5000,7 +4875,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2225cbb56d1119ff6c218"
         },
-        "number": 369,
         "title": "Convertri",
         "description": "Convertri is a fast, flexible, and powerful landing page builder designed to help businesses increase their conversion rates. The platform offers a range of advanced features such as dynamic text replacement, A/B testing, and mobile-responsive design. With Convertri, businesses can create high-converting landing pages quickly and easily, resulting in increased leads, sales, and revenue.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Convertri.png?media=1714509658",
@@ -5013,7 +4887,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2225cbb56d1119ff6c219"
         },
-        "number": 370,
         "title": "ClickFunnels",
         "description": "ClickFunnels offers a comprehensive solution for creating and managing sales funnels, without any technical know-how required. The platform provides a wide range of customizable templates and drag-and-drop functionality to simplify the funnel-building process. With ClickFunnels, you can increase conversions, streamline your sales process, and grow your business, all in one place.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/ClickFunnels.png?media=1714509658",
@@ -5026,7 +4899,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2225cbb56d1119ff6c21a"
         },
-        "number": 371,
         "title": "Samcart",
         "description": "SamCart simplifies e-commerce by providing a platform for creating and managing high-converting checkout pages. The platform offers advanced features such as one-click upsells, order bumps, and post-purchase upsells to boost your average order value. With SamCart, you can focus on growing your business without the hassle of coding or designing checkout pages, resulting in increased sales and profits.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Samcart.png?media=1714509658",
@@ -5039,7 +4911,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b2225cbb56d1119ff6c21b"
         },
-        "number": 372,
         "title": "Shopify",
         "description": "Shopify is the leading e-commerce platform that empowers businesses of all sizes to easily set up and manage their online store. The platform offers a wide range of features, including a user-friendly website builder, secure payment options, and robust analytics tools. With Shopify, businesses can focus on growing their brand and sales, without the stress of managing technical aspects of their online store.",
         "imageUrl": "N/A",
@@ -5372,7 +5243,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c234"
         },
-        "number": 385,
         "title": "Predis.ai",
         "description": "Predis.ai helps you make great social media creatives in seconds. No need to be an expert content creator; Predis.ai creates images, video, carousels, and captions, all in one place. Integrates with your favorite platforms, helps you stay active on social media, and available in 18 languages.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Predis-ai.png?media=1714509658",
@@ -5385,7 +5255,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c235"
         },
-        "number": 386,
         "title": "Kenji",
         "description": "Kenji optimizes your instagram game. The AI-powered instagram bot gets you more followers, likes, and engagement. Kenji is an AI-powered Instagram growth solution. No technical knowledge required. Kenji's easy setup and advanced artificial intelligence technology make it effortless to automate your Instagram engagement and gain real followers.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Kenji.png?media=1714509658",
@@ -5398,7 +5267,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c236"
         },
-        "number": 387,
         "title": "Ocoya",
         "description": "A platform to create, auto-generate and schedule content quicker. Content marketing, copywriting and social media in minutes.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Ocoya.png?media=1714509658",
@@ -5411,7 +5279,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c237"
         },
-        "number": 388,
         "title": "Copygenius",
         "description": "Copygenius uses artificial intelligence to write texts for websites, ad copy, blogs, descriptions, and anything you need copywriting for.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Copygenius.png?media=1714509658",
@@ -5424,7 +5291,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c238"
         },
-        "number": 389,
         "title": "Simple Phones",
         "description": "Never miss a call from a customer again. Use AI to answer your missed calls if you forward them to a different number or obtain a new one.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/SimplePhones.png?media=1714509658",
@@ -5437,7 +5303,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c239"
         },
-        "number": 390,
         "title": "CrawlQ",
         "description": "The Ultimate Solution for High-RoI Business Outcomes. Automate the content workflow by saving hundreds of hours in Niche research, just fill in a few questions, then based on their answers create the perfect content for your target audience.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/CrawlQ.png?media=1714509658",
@@ -5450,7 +5315,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c23a"
         },
-        "number": 391,
         "title": "Shakespeare AI",
         "description": "Shakespeare will write effective marketing copy for everything marketing using AI.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Shakespeare-ai.png?media=1714509658",
@@ -5463,7 +5327,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c23b"
         },
-        "number": 392,
         "title": "Text Cortex",
         "description": "Text Cortex is your one AI tool to write all the text copy you need, wether it's for your website, blog posts, ad copy, for marketing, or anything else - text cortex can do it effectively.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Text-Cortex.png?media=1714509658",
@@ -5476,7 +5339,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c23c"
         },
-        "number": 393,
         "title": "PhantomBuster",
         "description": "PhantomBuster stands out as a game-changer in the automation space with its advanced capabilities to extract data and automate complex workflows. Say goodbye to manual data entry and repetitive tasks, as PhantomBuster’s AI-powered algorithms do the heavy lifting for you. With unmatched speed, precision and scalability, PhantomBuster is the only automation tool you need to maximize your productivity and drive business growth.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/PhantomBuster.png?media=1714509658",
@@ -5489,7 +5351,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c23d"
         },
-        "number": 394,
         "title": "Anyword",
         "description": "Anyword’s AI writing assistant generates effective copy for anyone. Take the guesswork out of your marketing text with an AI copywriting tool that converts.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Anyword.png?media=1714509658",
@@ -5502,7 +5363,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c23e"
         },
-        "number": 395,
         "title": "Media Mister",
         "description": "Media Mister can help you grow your social presence. They offer a wide range of promotional services to boost your presence on all social media platforms",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/MediaMister.png?media=1714509658",
@@ -5515,7 +5375,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c23f"
         },
-        "number": 396,
         "title": "Shuffl",
         "description": "Shuffll is a cutting-edge video production platform that uses AI technology to streamline the creation process. Our platform allows businesses to easily create high-quality, personalized video content in a fraction of the time it would take using traditional methods.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/Shuffl.png?media=1714509658",
@@ -5528,7 +5387,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c240"
         },
-        "number": 397,
         "title": "NeuralFrames",
         "description": "NeuralFrames helps you bring your words to life. The AI technology lets you personalize your animation style and explore your imagination. Say goodbye to boring tasks and let artificial neural networks make your ideas a reality.",
         "imageUrl": "https://usercontent.one/wp/www.insidr.ai/wp-content/uploads/2023/08/NeuralFrames.png?media=1714509658",
@@ -5541,7 +5399,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c241"
         },
-        "number": 398,
         "title": "ImagineClip",
         "description": "ImagineClip is an AI video generator for social clips, avatar videos, and stylized visual effects. New users receive 50 free credits upon registration.",
         "imageUrl": "https://imagineclip.com/og.png",
@@ -5560,7 +5417,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c242"
         },
-        "number": 399,
         "title": "AI Product Scout",
         "description": "AI Product Scout is a bilingual archive of AI product commercialization cases, market signals, pricing notes, and product strategy research. It helps founders, product managers, builders, and researchers compare positioning, monetization patterns, launch angles, target users, and market signals across AI products.",
         "imageUrl": "",
@@ -5578,7 +5434,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c243"
         },
-        "number": 400,
         "title": "SocialEcho",
         "description": "SocialEcho is an AI-powered workspace for content creation and publishing, comment and direct-message management, social listening, analytics, and automation across 11 major international social platforms through official APIs.",
         "imageUrl": "",
@@ -5596,7 +5451,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c244"
         },
-        "number": 401,
         "title": "TANCO SkillHub",
         "description": "TANCO SkillHub is a public hub of reusable AI workflow Skills featuring concrete implementations for evidence review, modular delivery, handoff, chained execution, guardrails, and paid Skill workflow gates. It provides reusable prompting systems, agent workflows, and operational templates for effective AI skill management.",
         "imageUrl": "",
@@ -5614,7 +5468,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c245"
         },
-        "number": 402,
         "title": "InnerCanvas",
         "description": "InnerCanvas is an AI-guided drawing reflection tool for private self-awareness and journaling. It turns drawing prompts such as House-Tree-Person, Tree, Draw-a-Person, and Person in the Rain into carefully crafted AI-guided reflection reports. It is explicitly non-diagnostic and not a clinical assessment, screening, treatment, or crisis-support tool.",
         "imageUrl": "",
@@ -5633,7 +5486,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b300000000000000000001"
         },
-        "number": 403,
         "title": "Remio",
         "description": "Remio is a local-first AI memory and knowledge base desktop app for users and agents. It parses files, webpages, recordings, emails, messages, images, and notes into local indexes and vectors so AI workflows can retrieve focused context instead of repeatedly scanning folders or loading whole documents into prompts.",
         "imageURL": "https://remio.ai/favicon.ico",
@@ -5651,7 +5503,6 @@ export const toolsData = [
         "_id": {
             "$oid": "66b222efbb56d1119ff6c241"
         },
-        "number": 404,
         "title": "Roblox GUI Maker",
         "description": "Free AI-assisted Roblox Studio GUI planner for ScreenGui layouts, HUDs, menus, inventories, admin panels, and Lua UI starter-code ideas.",
         "imageURL": "https://res.cloudinary.com/dqp362rzh/image/upload/v1781751810/bihytjivjlx3d4fd50jy.png",
@@ -5664,7 +5515,6 @@ export const toolsData = [
         "_id": {
             "$oid": "fabf67d7d2e9ad799eed0026"
         },
-        "number": 405,
         "title": "Agent QA",
         "description": "Natural-language web, Android and iOS application testing with execution memory, a local dashboard and MCP tools for authoring tests, running suites and inspecting results.",
         "imageURL": "",
@@ -5681,7 +5531,6 @@ export const toolsData = [
         "_id": {
             "$oid": "6a9f96cb0c902d60a9567986"
         },
-        "number": 406,
         "title": "YYLO",
         "description": "Open-source command-line orchestrator for coding agents with Pi and Codex subagents, a dedicated branch/worktree per task, and typed task, validation, merge, and release-readiness boundaries.",
         "imageURL": "",
@@ -5698,7 +5547,6 @@ export const toolsData = [
         "_id": {
             "$oid": "68d0b7f40a3c9e215f000001"
         },
-        "number": 407,
         "title": "Magic Hour",
         "description": "AI video creation platform for text-to-video, image-to-video, face swap, lip sync, animation, and production API workflows.",
         "imageURL": "",
@@ -5715,7 +5563,6 @@ export const toolsData = [
         "_id": {
             "$oid": "891fb373904c6ebe0524e709"
         },
-        "number": 408,
         "title": "CurlShot",
         "description": "Screenshot API that turns a URL, HTML or Markdown into a PNG, JPEG, WebP, PDF or scrolling video, with an MCP server so AI agents can see web pages.",
         "imageURL": "",
@@ -5729,6 +5576,7 @@ export const toolsData = [
     },
     {
         "_id": {
+
             "$oid": "e4aa3f64d8620e30bd85e77d"
         },
         "number": 410,
@@ -5743,11 +5591,28 @@ export const toolsData = [
         "pricingPrice": "5 free credits on signup; paid from $14.9/month",
         "visitLink": "https://seedancenow.com"
     },
+
+  {
+    "_id":{
+=======
+            "$oid": "20bd9719259cfb5e1b2f9a63"
+        },
+        "title": "MakeImg",
+        "description": "AI photo generator that turns a text prompt or reference photo into a new image, with 11 models and free daily credits.",
+        "imageURL": "",
+        "categories": [
+            "AI Image Generators",
+            "AI Text to image"
+        ],
+        "pricingType": "Freemium",
+        "pricingPrice": "Free daily credits; paid plans available",
+        "visitLink": "https://makeimg.ai"
+    },
+  
     {
         "_id": {
             "$oid": "1e5b054d73d851a1d8b1fea9"
         },
-        "number": 408,
         "title": "deed.page",
         "description": "Static HTML hosting for AI agents: publish a page or small site to a permanent public URL with one API call, a remote MCP tool, or curl.",
         "imageURL": "",
@@ -5758,5 +5623,65 @@ export const toolsData = [
         "pricingType": "Freemium",
         "pricingPrice": "Free; Hobby $3/month",
         "visitLink": "https://deed.page"
-    }
+    },
+        {
+        "_id": {
+            "$oid": "0bb8ccebcd5e78cf9ff8311d"
+        },
+        "title": "DDScore",
+        "description": "Cross-checks pitch decks, financial models, and supporting documents against public sources for first-pass private-company due diligence.",
+        "imageURL": "",
+        "categories": [
+            "Finance AI",
+            "AI For Business"
+        ],
+        "pricingType": "Paid",
+        "pricingPrice": "See website",
+        "visitLink": "https://www.ddscore.ai/"
+    },
+    {
+        "_id": {
+            "$oid": "7c4965a4ef83d06515ba53c5"
+        },
+        "title": "DisconfirmAI",
+        "description": "AI investment research and reading tool that helps you look for evidence against your thesis before you commit. Daily reading from public sources, earnings and data research, alerts on changes you define, and a personal investment framework.",
+        "imageURL": "",
+        "categories": [
+            "AI Assistant",
+            "AI For Business"
+        ],
+        "pricingType": "Free",
+        "pricingPrice": "Free at present",
+        "visitLink": "https://disconfirmai.com/en"
+    },
+       {
+        "_id": {
+            "$oid": "e5458d120311c068d15a4234"
+        },
+        "title": "PawMambo",
+        "description": "Create a short AI dog dance video from a dog photo and a separate dance-reference clip.",
+        "imageURL": "",
+        "categories": [
+            "AI Video Generators",
+            "AI Animation Tools"
+        ],
+        "pricingType": "Freemium",
+        "pricingPrice": "20 one-time credits for new accounts; packs from $6.99",
+        "visitLink": "https://pawmambo.com/"
+    },
+    {
+        "_id": {
+            "$oid": "2b23c178c5e4cf12a3f21621"
+        },
+        "title": "Kite",
+        "description": "Design tool your AI agents and your team share. Claude, ChatGPT, Cursor or Codex connect through Kite's hosted MCP server and draw real, editable layers (frames, text, components, auto layout) in the same file the team edits live. Copy any frame to Figma or as HTML, React or Tailwind.",
+        "imageURL": "",
+        "categories": [
+            "AI Developer Tools",
+            "AI Productivity Tools"
+        ],
+        "pricingType": "Freemium",
+        "pricingPrice": "Free; Pro $16/editor/month billed yearly",
+        "visitLink": "https://kite.new"
+    },
 ]

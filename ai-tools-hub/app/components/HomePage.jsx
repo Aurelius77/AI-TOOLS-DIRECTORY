@@ -219,7 +219,10 @@ export default function HomePage() {
          <section className="mt-4 grid grid-cols-1 gap-4">
             {currentTools.length > 0 ? (
                currentTools.map((tool) => (
-                  <Card key={tool._id?.$oid || tool.title} tool={tool} />
+                  <Card
+                     key={tool._id?.$oid || tool._id || tool.visitLink || tool.title}
+                     tool={tool}
+                  />
                ))
             ) : (
                <div className="rounded-lg border border-white/25 bg-white p-8 text-center text-slate-700 shadow-lg">
