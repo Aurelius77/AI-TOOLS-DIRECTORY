@@ -5684,4 +5684,20 @@ export const toolsData = [
         "pricingPrice": "Free; Pro $16/editor/month billed yearly",
         "visitLink": "https://kite.new"
     },
+    {
+        "_id": {
+            "$oid": "693f1a8b0000000000000001"
+        },
+        "title": "Health Vietnam",
+        "description": "Free 15-language evidence-based health directory (CC BY 4.0) paired with 41 browser-private clinical calculators, 5 installable SKILL.md agent skills, OpenAPI 3.1 endpoints, and a zero-auth Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp).",
+        "imageURL": "",
+        "categories": [
+            "Health AI",
+            "Free AI Tools",
+            "AI Developer Tools"
+        ],
+        "pricingType": "Free",
+        "pricingPrice": "Free (no signup or API key required)",
+        "visitLink": "https://healthvietnam.com/en/ai-agent"
+    },
 ]
