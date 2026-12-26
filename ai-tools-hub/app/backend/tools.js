@@ -5700,4 +5700,6 @@ export const toolsData = [
         "pricingPrice": "Free (no signup or API key required)",
         "visitLink": "https://healthvietnam.com/en/ai-agent"
     },
+{"_id":{"$oid":"20261226abcdef0000000001"},"title":"Seb AI","description":"Seb AI (https://sebaioffical.lovable.app) — free AI chat, no sign-up, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API with tools+reasoning supported, all models trained by Seb AI Inc.","imageURL":"","categories":["AI Chatbots","AI Chatbot","Free AI Tools","AI Developer Tools"],"pricingType":"Freemium","pricingPrice":"Free","visitLink":"https://sebaioffical.lovable.app"},
+
 ]
