@@ -5700,4 +5700,21 @@ export const toolsData = [
         "pricingPrice": "Free (no signup or API key required)",
         "visitLink": "https://healthvietnam.com/en/ai-agent"
     },
+    {
+        "_id": {
+            "$oid": "69420a170000000000000001"
+        },
+        "title": "SeedTopic",
+        "description": "Self-serve Reddit marketing and AI-agent automation platform featuring a free subreddit rule and 3-tier deletion-risk pre-checker (https://seedtopic.com/tools/subreddit-precheck?lang=en), Customer REST API (https://seedtopic.com/api-docs?lang=en#mcp), and MIT zero-dependency Python stdio MCP server v0.2.0 (https://github.com/Pocketaigc/seedtopic-mcp) with offline zero-key --demo mode and 48h-30d logged-out retention tracking.",
+        "imageURL": "",
+        "categories": [
+            "Marketing",
+            "Social Media",
+            "AI Developer Tools",
+            "Free AI Tools"
+        ],
+        "pricingType": "Freemium",
+        "pricingPrice": "Free rule pre-check & offline --demo MCP; pay-as-you-go publishing from $18 (no monthly fee)",
+        "visitLink": "https://seedtopic.com/en/home"
+    },
 ]
