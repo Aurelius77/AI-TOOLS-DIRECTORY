@@ -5706,6 +5706,21 @@ export const toolsData = [
     },
     {
         "_id": {
+            "$oid": "338f3fcf05d13164297b9ef5"
+        },
+        "title": "Seele AI",
+        "description": "Build a playable game from a written description, edit the level layout and publish a web version for playtesting.",
+        "imageURL": "",
+        "categories": [
+            "AI Coding",
+            "AI Game Development"
+        ],
+        "pricingType": "Freemium",
+        "pricingPrice": "360 starter Koins and free web publishing",
+        "visitLink": "https://www.seeles.ai/"
+    },
+    {
+        "_id": {
             "$oid": "69420a170000000000000001"
         },
         "title": "SeedTopic",
