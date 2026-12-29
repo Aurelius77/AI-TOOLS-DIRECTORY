@@ -1,6 +1,10 @@
 export const toolsData = [
+    {"_id":{"$oid":"20261223a11e110000000001"},"title":"MartLLM","description":"Paid model market for chat, image, video, music and speech behind one OpenAI-compatible endpoint and a hosted MCP server. A quote call returns the hard maximum cost of the next request and generation runs inside that ceiling. Prepaid credit, no free tier.","imageURL":"","categories":["AI Image Generators","Text to Video AI","AI Developer Tools"],"pricingType":"Paid","pricingPrice":"Prepaid credit from $5, no free tier","visitLink":"https://martllm.com/"},
+    {"_id": {"$oid": "202612207365616c6564696e01"}, "title": "SealedIn", "description": "Privacy-focused AI router with no account, email or registration, uncensored models and abliterated routes. OpenAI- and Anthropic-compatible APIs; free public MCP model, pricing and documentation discovery. Inference is separately prepaid.", "imageURL": "", "categories": ["AI Developer Tools"], "pricingType": "Paid", "pricingPrice": "Prepaid usage-based inference; MCP discovery is free", "visitLink": "https://sealedin.ai"},
         {"_id":{"$oid":"20261215be110a0000000001"},"title":"Beiluo API / 北洛API","description":"Independent paid third-party multi-model API gateway for developers, with compatible API endpoints, API keys, quotas, usage and billing controls, and request history. Not an official upstream provider.","imageURL":"","categories":["AI Developer Tools"],"pricingType":"Paid","pricingPrice":"Usage-based; see the current model pricing on the website","visitLink":"https://beiluoxi.xyz/"},
     {"_id":{"$oid":"a9c5202611240000a9c50001"},"title":"ChatSequel","description":"Free Chrome and Edge extension that continues ChatGPT replies after a configurable delay, with per-tab controls and context handoff.","imageURL":"","categories":["AI Productivity Tools"],"pricingType":"Free","pricingPrice":"Free extension; ChatGPT usage limits apply","visitLink":"https://vertexforth.com/en/prax9/chatsequel"},
+    {"_id":{"$oid":"202612175008e58000000001"},"title":"SpokesX","description":"AI spokesperson and prompt-based video marketing workspace unifying brand spaces, reusable AIGC actors, Seedance/Veo/Nano Banana 2 studio models, upfront credit quotes, pre-publish review, local MP4 export, and 6 free no-login short-form video planning tools (/tools).","imageURL":"https://www.spokesx.com/favicon.ico","categories":["AI Video Generator","Text to Video AI","AI Marketing","AI Social Media","AI Video Tools"],"pricingType":"Paid","pricingPrice":"From $49/month ($420/year); 6 free no-login tools at /tools","visitLink":"https://www.spokesx.com"},
+    {"_id":{"$oid":"1a64c79969476e7132de4e12"},"title":"Improvado AI Agent","description":"Analyzes connected marketing data to compare campaign spend and results across ad channels and create charts and reports.","imageURL":"","categories":["AI Marketing"],"pricingType":"Paid","pricingPrice":"See Improvado pricing for current plans","visitLink":"https://improvado.io/products/ai-agent"},
     {
         "_id": {
             "$oid": "492bb03f469fa272961bb806"
@@ -5714,5 +5718,22 @@ export const toolsData = [
         "pricingType": "Freemium",
         "pricingPrice": "360 starter Koins and free web publishing",
         "visitLink": "https://www.seeles.ai/"
+    },
+    {
+        "_id": {
+            "$oid": "69420a170000000000000001"
+        },
+        "title": "SeedTopic",
+        "description": "Self-serve Reddit marketing and AI-agent automation platform featuring a free subreddit rule and 3-tier deletion-risk pre-checker (https://seedtopic.com/tools/subreddit-precheck?lang=en), Customer REST API (https://seedtopic.com/api-docs?lang=en#mcp), and MIT zero-dependency Python stdio MCP server v0.2.0 (https://github.com/Pocketaigc/seedtopic-mcp) with offline zero-key --demo mode and 48h-30d logged-out retention tracking.",
+        "imageURL": "",
+        "categories": [
+            "Marketing",
+            "Social Media",
+            "AI Developer Tools",
+            "Free AI Tools"
+        ],
+        "pricingType": "Freemium",
+        "pricingPrice": "Free rule pre-check & offline --demo MCP; pay-as-you-go publishing from $18 (no monthly fee)",
+        "visitLink": "https://seedtopic.com/en/home"
     },
 ]
