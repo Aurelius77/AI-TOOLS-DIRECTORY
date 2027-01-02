@@ -5721,4 +5721,19 @@ export const toolsData = [
         "pricingPrice": "Free rule pre-check & offline --demo MCP; pay-as-you-go publishing from $18 (no monthly fee)",
         "visitLink": "https://seedtopic.com/en/home"
     },
+    {
+        "_id": {
+            "$oid": "b4c78c1f1d09ae466d78ae35"
+        },
+        "title": "GenPlenty",
+        "description": "Generate an image or upload a still, then describe camera movement for a short video and preview the cost in credits.",
+        "imageURL": "",
+        "categories": [
+            "AI Video Generators",
+            "AI Animation Tools"
+        ],
+        "pricingType": "Paid",
+        "pricingPrice": "Lite: $16 per month billed monthly",
+        "visitLink": "https://genplenty.com/"
+    },
 ]
